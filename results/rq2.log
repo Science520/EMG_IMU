@@ -1,0 +1,12 @@
+P1 30 motion features; 684 scored trial-channel-models
+P2 30 motion features; 714 scored trial-channel-models
+P3 30 motion features; 714 scored trial-channel-models
+P4 30 motion features; 708 scored trial-channel-models
+P5 0 motion features; 225 scored trial-channel-models
+model       force    fusion       imu
+subject                              
+P1      -0.059885 -0.027190 -0.031436
+P2      -0.025556  0.173498  0.160516
+P3      -0.024280  0.097389  0.076361
+P4      -0.034606  0.427143  0.423307
+P5      -0.051289       NaN       NaN

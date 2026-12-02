@@ -24,3 +24,13 @@ quality.csv 保存整段的样本缺失、24 位 ADC 触轨、最长恒值段及
 profiles.csv.gz 存放有效试次的 101 点时间归一包络；纵轴仍为 mV。repeatability.csv 给出同方向有效重复数、平均包络幅值的跨试次 CV 与试次波形两两 Pearson 相关的中位数。selectivity.csv 比较四个方向的试次中位幅值，统计同轮中首选方向单独胜出的次数。四方向各至少有三次有效重复才参与筛选。候选须同时满足首选/次选 ≥1.25、至少三轮胜出、首选方向 CV ≤0.30 与相关中位数 ≥0.50。固定的方向顺序可能混入顺序效应。指标反映提示锁定的重复性，单人候选需独立数据验证。
 
 图 1 是预先指定的 P1 第一轮左移 CH1；图 2 给出 P1 的 16 通道，各图独立幅值刻度；图 3 和图 4 均按三人分开。缩写 GMed、RF、VL、VM、BF、TA、Gastroc、Sol 依次对应臀中肌、股直肌、股外侧肌、股内侧肌、股二头肌、胫骨前肌、腓肠肌、比目鱼肌。L/R 分别为左侧和右侧。
+
+## 2026-12-02 五人版本
+
+P4、P5 对应 20261125-104117、113654，通道映射沿用 metadata.md。重跑上面两个命令后执行以下步骤（另需 scikit-learn）。P1–P3 使用项目内既有 IMU/results 配对产物；P4 使用新增 DOT CSV 行为对齐；P5 仅有力板覆盖。图 3、4 已扩展为五人。最新报告为 results/RQ1.md、results/RQ2.md。
+
+```bash
+OPENBLAS_NUM_THREADS=1 python -u code/mechanics.py >results/mechanics.log 2>&1
+OPENBLAS_NUM_THREADS=1 python -u code/rq2.py >results/rq2.log 2>&1
+python code/pair_figure.py >results/pair_figure.log 2>&1
+```

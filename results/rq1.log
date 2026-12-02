@@ -14,6 +14,15 @@ subject  channel muscle preferred  lead_ratio  wins  complete_rounds       cv  s
      P3        7   左腓肠肌   forward    1.504141     4                4 0.123238 0.793579       True
      P3        9   右臀中肌     right    1.320761     3                4 0.117131 0.912655       True
      P3       15   右腓肠肌   forward    1.258891     4                4 0.062840 0.857345       True
+     P4        3  左股外侧肌  backward    1.341838     3                3 0.078647 0.724218       True
+     P4        5  左股二头肌   forward    1.772821     3                3 0.245323 0.768246       True
+     P4        7   左腓肠肌   forward    2.989577     3                3 0.162172 0.525139       True
+     P4       10   右股直肌  backward   12.531978     3                3 0.067830 0.903995       True
+     P4       11  右股外侧肌  backward    5.426668     4                4 0.083784 0.851082       True
+     P4       12  右股内侧肌  backward    3.479776     4                4 0.096165 0.863886       True
+     P4       15   右腓肠肌   forward    1.461613     3                4 0.157663 0.889122       True
+     P5       10   右股直肌  backward    2.379183     3                3 0.151796 0.881078       True
+     P5       12  右股内侧肌  backward    2.341315     4                4 0.201735 0.905229       True
 Saved fig1_processing
 Saved fig2_envelopes
 Saved fig3_directions

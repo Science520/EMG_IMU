@@ -7,7 +7,7 @@ from scipy import signal, ndimage, stats
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'results'
-IDS = {'112801':'P1', '113314':'P2', '120813':'P3-abort', '121156':'P3'}
+IDS = {'112801':'P1', '113314':'P2', '120813':'P3-abort', '121156':'P3', '104117':'P4', '113654':'P5'}
 MUSCLES = ['臀中肌','股直肌','股外侧肌','股内侧肌','股二头肌','胫骨前肌','腓肠肌','比目鱼肌']
 DIR = ['left','right','forward','backward']
 

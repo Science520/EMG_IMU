@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from process import OUT, DIR
 
-SUB=['P1','P2','P3']
+SUB=['P1','P2','P3','P4','P5']
 NAMES=['GMed','RF','VL','VM','BF','TA','Gastroc','Sol']
 LABELS=[f'{i+1:02d}  {"L" if i<8 else "R"} {NAMES[i%8]}' for i in range(16)]
 plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42})
@@ -69,7 +69,7 @@ def plots(w,m):
     mm=m.copy()
     mm['relative']=np.log2(mm.median_mV/mm.groupby(['subject','channel']).median_mV.transform('mean'))
     mm.loc[mm.groupby(['subject','channel']).direction.transform('count')<4,'relative']=np.nan
-    fig,axs=plt.subplots(1,3,sharey=True,figsize=(9,6.6),layout='constrained')
+    fig,axs=plt.subplots(1,len(SUB),sharey=True,figsize=(14,6.6),layout='constrained')
     limit=abs(mm.relative).max()
     for ax,s in zip(axs,SUB):
         mat=mm[mm.subject==s].pivot(index='channel',columns='direction',values='relative').reindex(index=range(1,17),columns=DIR)
@@ -80,13 +80,13 @@ def plots(w,m):
     fig.suptitle('Directional modulation within participant and channel')
     fig.supxlabel('Grey cells indicate insufficient data for a four-direction comparison',fontsize=9)
     save(fig,'fig3_directions')
-    fig,axs=plt.subplots(1,2,sharey=True,figsize=(11,7),layout='constrained')
+    fig,axs=plt.subplots(1,2,sharey=True,figsize=(15,7),layout='constrained')
     for ax,key,title,cmap in zip(axs,['cv','shape_r'],['A   Amplitude CV','B   Median pairwise waveform correlation'],['viridis','RdBu_r']):
         matrix=mm.assign(**{key:mm[key].where(mm.n>=3)}).pivot(index='channel',columns=['subject','direction'],values=key).reindex(index=range(1,17),columns=pd.MultiIndex.from_product([SUB,DIR]))
         im=ax.imshow(matrix,aspect='auto',cmap=plt.get_cmap(cmap).with_extremes(bad='#b8b8b8'),vmin=0 if key=='cv' else -1,vmax=mm.cv.max() if key=='cv' else 1)
-        ax.set_xticks(range(12),['L','R','F','B']*3); ax.set_title(title,fontsize=11,pad=22)
-        for x,s in zip([1.5,5.5,9.5],SUB): ax.text(x,-.9,s,ha='center',fontsize=9)
-        for x in [3.5,7.5]: ax.axvline(x,color='white',lw=2)
+        ax.set_xticks(range(4*len(SUB)),['L','R','F','B']*len(SUB)); ax.set_title(title,fontsize=11,pad=22)
+        for x,s in zip(np.arange(len(SUB))*4+1.5,SUB): ax.text(x,-.9,s,ha='center',fontsize=9)
+        for x in np.arange(1,len(SUB))*4-.5: ax.axvline(x,color='white',lw=2)
         fig.colorbar(im,ax=ax,shrink=.65)
     axs[0].set_yticks(range(16),LABELS)
     fig.supxlabel('Cue direction within each participant  ·  Grey cells have fewer than 3 repetitions')
