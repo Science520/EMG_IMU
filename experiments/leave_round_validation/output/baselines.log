@@ -1,0 +1,19 @@
+P1 (16, 1109935) 2047.987 Hz 16 shift events
+P2 (16, 1155852) 2047.99 Hz 16 shift events
+P3-abort (16, 276899) 2048.006 Hz 4 shift events
+P3 (16, 1439117) 2047.978 Hz 16 shift events
+P4 (16, 1234750) 2048.062 Hz 16 shift events
+P5 (16, 1360147) 2047.977 Hz 16 shift events
+RQ1 verified: 1165 valid profiles, 24 candidates
+       trial_best_s  r_at_shared_offset  heldout_offset_s  offset_s
+trial
+1            -67.84            0.561432            -67.84    -67.84
+2            -67.84            0.694761            -67.80    -67.84
+3            -67.16            0.546599            -67.84    -67.84
+4            -67.80            0.560301            -67.84    -67.84
+P1 RQ2 pairing and Ridge: 1584 rows, 30 IMU dimensions
+P2 RQ2 pairing and Ridge: 1584 rows, 30 IMU dimensions
+P3 RQ2 pairing and Ridge: 1584 rows, 30 IMU dimensions
+P4 RQ2 pairing and Ridge: 1584 rows, 30 IMU dimensions
+P5 RQ2 pairing and Ridge: 1584 rows, 0 IMU dimensions
+Historical RQ2 verified: 3045 scored fold-direction-channel-modality combinations

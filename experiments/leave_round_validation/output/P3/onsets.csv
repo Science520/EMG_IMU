@@ -1,0 +1,17 @@
+trial,direction,onset_s,status
+1,backward,,no_verified_sagittal_marker
+1,forward,,no_verified_sagittal_marker
+1,left,1.3000000000000016,detected
+1,right,1.2000000000000015,detected
+2,backward,,no_verified_sagittal_marker
+2,forward,,no_verified_sagittal_marker
+2,left,,missing_baseline
+2,right,,missing_baseline
+3,backward,,no_verified_sagittal_marker
+3,forward,,no_verified_sagittal_marker
+3,left,,missing_baseline
+3,right,1.2000000000000015,detected
+4,backward,,no_verified_sagittal_marker
+4,forward,,no_verified_sagittal_marker
+4,left,,no_sustained_excursion
+4,right,1.800000000000002,detected

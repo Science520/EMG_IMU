@@ -1,0 +1,33 @@
+Native history tests passed, seed=17
+P2 starts: 16 trials, 238/256 valid channel-trials, 5 DOT streams
+P2 Q1: 245 predictions, including sensitivity controls
+  force/common: 1095/1592 points
+  force/own: 1095/1592 points
+  imu/common: 1095/1592 points
+  imu/own: 1592/1592 points
+  fusion/common: 1095/1592 points
+  fusion/own: 1095/1592 points
+P2 Q2: 421340 verified prediction records
+P3 starts: 16 trials, 238/256 valid channel-trials, 5 DOT streams
+P3 Q1: 240 predictions, including sensitivity controls
+  force/common: 1121/1590 points
+  force/own: 1121/1590 points
+  imu/common: 1121/1590 points
+  imu/own: 1590/1590 points
+  fusion/common: 1121/1590 points
+  fusion/own: 1121/1590 points
+P3 Q2: 427408 verified prediction records
+P4 starts: 16 trials, 236/256 valid channel-trials, 5 DOT streams
+P4 Q1: 236 predictions, including sensitivity controls
+  force/common: 1163/1593 points
+  force/own: 1163/1593 points
+  imu/common: 1163/1593 points
+  imu/own: 1593/1593 points
+  fusion/common: 1163/1593 points
+  fusion/own: 1163/1593 points
+P4 Q2: 435676 verified prediction records
+P5 starts: 16 trials, 225/256 valid channel-trials, 0 DOT streams
+P5 Q1: 245 predictions, including sensitivity controls
+  force/common: 1100/1595 points
+  force/own: 1100/1595 points
+P5 Q2: 124112 verified prediction records

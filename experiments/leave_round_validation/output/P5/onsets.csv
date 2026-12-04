@@ -1,0 +1,17 @@
+trial,direction,onset_s,status
+1,backward,,no_verified_sagittal_marker
+1,forward,,no_verified_sagittal_marker
+1,left,1.5000000000000018,detected
+1,right,1.0500000000000016,detected
+2,backward,,no_verified_sagittal_marker
+2,forward,,no_verified_sagittal_marker
+2,left,1.5250000000000017,detected
+2,right,1.4500000000000015,detected
+3,backward,,no_verified_sagittal_marker
+3,forward,,no_verified_sagittal_marker
+3,left,,missing_baseline
+3,right,1.4250000000000016,detected
+4,backward,,no_verified_sagittal_marker
+4,forward,,no_verified_sagittal_marker
+4,left,,missing_baseline
+4,right,0.9000000000000014,detected

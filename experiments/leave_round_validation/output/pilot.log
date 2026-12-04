@@ -1,0 +1,11 @@
+Native history tests passed, seed=17
+P1 starts: 16 trials, 228/256 valid channel-trials, 5 DOT streams
+P1 Q1: 240 predictions, including sensitivity controls
+  force/common: 1191/1588 points
+  force/own: 1191/1588 points
+  imu/common: 1191/1588 points
+  imu/own: 1588/1588 points
+  fusion/common: 1191/1588 points
+  fusion/own: 1191/1588 points
+P1 Q2: 430336 verified prediction records
+P1 causal EMG reference verified
