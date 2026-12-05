@@ -1,3 +1,4 @@
+# Validated with Python 3.13. No GPU dependency.
 numpy==2.3.5
 scipy==1.16.3
 pandas==2.3.3

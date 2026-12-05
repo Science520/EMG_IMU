@@ -1,0 +1,17 @@
+Baseline commit: 6aaf7c4c3c462ad4d9097d891ee3a39040f81df6
+Archives matched: 15/15
+Verified SHA-256 and size of 11 data members
+Loopback HTTP copy matches the original archive and manifest. It was never a public endpoint.
+Joint regression gradient, missing-target masking, rank dimensions, convergence and fold isolation passed
+P1: archive M0 predictions and Q1 predictions match
+P1: 628436 point predictions, 40 metrics recomputed; 0/16 selected outer joint fits reached a non-success status
+P2: archive M0 predictions and Q1 predictions match
+P2: 621395 point predictions, 40 metrics recomputed; 0/16 selected outer joint fits reached a non-success status
+P3: archive M0 predictions and Q1 predictions match
+P3: 628848 point predictions, 40 metrics recomputed; 0/16 selected outer joint fits reached a non-success status
+P4: archive M0 predictions and Q1 predictions match
+P4: 638571 point predictions, 40 metrics recomputed; 0/16 selected outer joint fits reached a non-success status
+P5: archive M0 predictions and Q1 predictions match
+P5: 108598 point predictions, 40 metrics recomputed; 0/4 selected outer joint fits reached a non-success status
+Verified 2625848 point predictions across the five participants
+Validated 8927 signed/clipped direction combinations and 4 figures

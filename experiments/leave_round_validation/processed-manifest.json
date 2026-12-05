@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "P1_mechanics.npz",
+      "bytes": 1094654,
+      "sha256": "ae15cd6915c8357d29ee441442fabdf82f462e22b13c516cc83dfa57e8ad8f93",
+      "purpose": "trial-window force and DOT axes",
+      "source": "native mechanical observations with fixed clock alignment"
+    },
+    {
+      "path": "P2_mechanics.npz",
+      "bytes": 1096694,
+      "sha256": "59355b09f665fd4bdb024a64a6e74e1c71b4c10f901b1ee2c3967cc132eb4e85",
+      "purpose": "trial-window force and DOT axes",
+      "source": "native mechanical observations with fixed clock alignment"
+    },
+    {
+      "path": "P3_mechanics.npz",
+      "bytes": 1096574,
+      "sha256": "d94df4badfaa1c2321a3566fbbb41399e703dce61d5b24bfabfc821792a69b4e",
+      "purpose": "trial-window force and DOT axes",
+      "source": "native mechanical observations with fixed clock alignment"
+    },
+    {
+      "path": "P4_mechanics.npz",
+      "bytes": 1097078,
+      "sha256": "dc46e9ffc0addb4b08831b1082fd67f6f39490ca441f59ceeafd8ad2cfa71154",
+      "purpose": "trial-window force and DOT axes",
+      "source": "native mechanical observations with fixed clock alignment"
+    },
+    {
+      "path": "P5_mechanics.npz",
+      "bytes": 73262,
+      "sha256": "fe5582113c0c218d72db339232a656665ee4328ca563f440551a7d347dcaa8fe",
+      "purpose": "trial-window force and DOT axes",
+      "source": "native mechanical observations with fixed clock alignment"
+    },
+    {
+      "path": "causal_CH1.csv",
+      "bytes": 244564,
+      "sha256": "eb3a4567edf80731f442c7c679a78d3cdf5665d70e8148810c65ef01e885e184",
+      "purpose": "causal reference and receipt statistics",
+      "source": "P1 causal native EMG/force processing"
+    },
+    {
+      "path": "features.csv",
+      "bytes": 182710,
+      "sha256": "e0c8afb7ced9a3767d3c1f3e1b6faba9d836329cf30aede5e8c8ca147e618b24",
+      "purpose": "classification and historical Q1 reference",
+      "source": "rebuild from lab ADC and event exports"
+    },
+    {
+      "path": "profiles.csv",
+      "bytes": 2463140,
+      "sha256": "ee77fd5df54120d213a1e4be8a85efaf293230fdf962f2535baca45ab39b09c5",
+      "purpose": "classification and historical Q1 reference",
+      "source": "rebuild from lab ADC and event exports"
+    },
+    {
+      "path": "realtime_CH1_receipt_timing.csv",
+      "bytes": 120,
+      "sha256": "ef87ee9af66be64b337b3de2f7ab8295a583644f8b38fc62e5d366ba8642a6ea",
+      "purpose": "causal reference and receipt statistics",
+      "source": "P1 causal native EMG/force processing"
+    },
+    {
+      "path": "repeatability.csv",
+      "bytes": 27693,
+      "sha256": "d344497d711bea1510086007e9732c5d331ab5cdcd140c2f5ed8b9aa58f23e77",
+      "purpose": "classification and historical Q1 reference",
+      "source": "rebuild from lab ADC and event exports"
+    },
+    {
+      "path": "selectivity.csv",
+      "bytes": 5976,
+      "sha256": "9dcab9028d98e6025d8d7aa88622866cfb0c101ab3acdede6877795c8a320a0a",
+      "purpose": "classification and historical Q1 reference",
+      "source": "rebuild from lab ADC and event exports"
+    }
+  ]
+}

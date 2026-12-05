@@ -1,5 +1,9 @@
 # 四方向重心转移 EMG 分析
 
+## 留整轮扩展与复算
+
+新版采用有符号设备轴、模长两种表征分别比较当前和历史输入，并比较独立 Ridge、旧 PCA 投影和联合低秩模型。参见[运行入口](experiments/leave_round_validation/README.md)、[数据说明及公开范围](experiments/leave_round_validation/DATA.md)和[新版中文报告](experiments/leave_round_validation/新版报告.md)。
+
 在 EMG_IMU 目录运行以下命令，输出存于 results。Python 需要 NumPy、SciPy、pandas、Matplotlib。process.py 面向本批 Z2N-K41 原生单段数据；新增设备或多段重连记录时应重新核对校准和时钟。
 
 ```bash

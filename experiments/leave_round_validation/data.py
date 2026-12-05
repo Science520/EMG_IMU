@@ -65,7 +65,7 @@ def sources(sid, baseline):
     return folder, origin, result
 
 
-def windows(sources_by_name, times, start):
+def windows(sources_by_name, times, start, *, signed_history=False):
     # Every 25 ms is checked for freshness, even where the FIR skips the lag.
     lag_grid = np.arange(max(WINDOWS) // round(DT * 1000) + 1) * DT
     query = times[:, None] - lag_grid
@@ -86,6 +86,9 @@ def windows(sources_by_name, times, start):
                           for block in motion for span in [slice(0, 3), slice(3, 6)]], axis=2)
         out['imu'] = (raw[:, 0], norms, valid)
         out['fusion'] = (np.hstack([force[:, 0], raw[:, 0]]), np.dstack([enhanced, norms]), valid & force_ok)
+    if signed_history and motion:
+        out['imu_axis'] = (raw[:, 0], raw, valid)
+        out['fusion_axis'] = (out['fusion'][0], np.dstack([enhanced, raw]), valid & force_ok)
     return out
 
 

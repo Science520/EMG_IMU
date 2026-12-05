@@ -27,9 +27,11 @@ def receipt_timing(folder, sample_time, anchor, output):
     out.to_csv(output / 'realtime_CH1_receipt_timing.csv', index=False)
 
 
-def run(trials, source, folder, origin, output):
+def prepare(trials, source, folder, origin, output):
     clock = json.loads((folder / 'streams.json').read_text())['emg/ch_01']['sdk_clock_anchor']
-    adc, time, fs, _ = process.native(folder, clock['platform_perf_counter_s'] - clock['sdk_monotonic_s'])
+    anchor = clock['platform_perf_counter_s'] - clock['sdk_monotonic_s']
+    adc, time, fs, _ = process.native(folder, anchor)
+    receipt_timing(folder, time, anchor, output)
     cal = next(c for c in json.loads((folder / 'calibration/emg_sdk_metadata.json').read_text())['channels'] if c['tag'] == 0)
     signal = np.sin(np.arange(2000) / 10)
     prefix = causal_envelope(signal, fs)[:1000]
@@ -53,6 +55,10 @@ def run(trials, source, folder, origin, output):
         features.append(force[valid][:, [0, 5, 10]].reshape(-1, 6))
     index = pd.concat(items, ignore_index=True)
     x = np.vstack(features)
+    return index, x
+
+
+def predict(index, x, output):
     y, rounds = index.true.to_numpy()[:, None], index.fold.to_numpy()
     rows = []
     for fold, tr, te, _ in rounds_split(rounds):
@@ -62,3 +68,7 @@ def run(trials, source, folder, origin, output):
     frame = pd.concat(rows)
     frame.to_csv(output / 'realtime_CH1.csv.gz', index=False)
     scores(frame, ['model']).to_csv(output / 'realtime_CH1_scores.csv', index=False)
+
+
+def run(trials, source, folder, origin, output):
+    predict(*prepare(trials, source, folder, origin, output), output)
