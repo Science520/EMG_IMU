@@ -1,18 +1,68 @@
 {
   "seed": 17,
-  "rounds": [1, 2, 3, 4],
-  "directions": ["left", "right", "forward", "backward"],
+  "rounds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "directions": [
+    "left",
+    "right",
+    "forward",
+    "backward"
+  ],
   "grid_hz": 40,
   "maximum_source_gap_s": 0.051,
-  "windows_ms": [100, 250, 500],
+  "windows_ms": [
+    100,
+    250,
+    500
+  ],
   "lag_step_ms": 50,
-  "ridge_alphas": [10, 100],
-  "ranks": [2, 4],
+  "ridge_alphas": [
+    10,
+    100
+  ],
+  "ranks": [
+    2,
+    4
+  ],
   "logistic_c": 0.1,
   "imu": {
-    "P1": ["*1028*/results/native*.gz", "sensor_elapsed_s", -24.99, "valid_kinematic_sample"],
-    "P2": ["*1111*/results/native_113310*.gz", "record_elapsed_s", -10.16, "sample_valid"],
-    "P3": ["*1111*/results/native_121403*.gz", "record_elapsed_s", 120.88, "sample_valid"],
-    "P4": ["P4_DOT*.gz", "elapsed_s", -67.84, null]
+    "P1": [
+      "*1028*/results/native*.gz",
+      "sensor_elapsed_s",
+      -24.99,
+      "valid_kinematic_sample"
+    ],
+    "P2": [
+      "*1111*/results/native_113310*.gz",
+      "record_elapsed_s",
+      -10.16,
+      "sample_valid"
+    ],
+    "P3": [
+      "*1111*/results/native_121403*.gz",
+      "record_elapsed_s",
+      120.88,
+      "sample_valid"
+    ],
+    "P4": [
+      "P4_DOT*.gz",
+      "elapsed_s",
+      -67.84,
+      null
+    ]
+  },
+  "joint": {
+    "seed": 17,
+    "penalties": [
+      0.003,
+      0.012
+    ],
+    "max_iterations": 120,
+    "ftol": 1e-08,
+    "gtol": 1e-05
   }
 }
